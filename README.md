@@ -1,53 +1,63 @@
 # 🗂️ Sistema de Consulta de Departamentos
 
-Trabalho de importação e consulta de registros departamentais em C++, com interface colorida no terminal.
+Sistema desenvolvido em **C++** para importação, organização e consulta de registros departamentais por meio de um arquivo texto, com interface colorida no terminal.
+
+---
+
+## ✨ Funcionalidades
+
+* 📥 Importação de registros a partir do arquivo `ARQIMPORT.txt`
+* 🔎 Pesquisa por palavra-chave
+* 🏢 Pesquisa por departamento
+* 📋 Listagem de todos os departamentos
+* ⚡ Utilização dos algoritmos **Shell Sort**, **Heap Sort** e **Merge Sort** para ordenação dos registros
 
 ---
 
 ## 📁 Estrutura do projeto
 
-```
+```text
 .
-├── Trab.cpp          # Código-fonte principal
-├── ARQIMPORT.txt     # Arquivo de entrada com os registros
-└── README.md         # Este arquivo
+├── Trab.cpp
+├── ARQIMPORT.txt
+├── README.md
+└── METODOS_ORDENACAO.md
 ```
 
 ---
 
-## 📋 Formato do arquivo de entrada
+## 📋 Formato do arquivo
 
 Cada linha do `ARQIMPORT.txt` segue o padrão:
 
-```
+```text
 CODIGO DEPARTAMENTO PALAVRA1 PALAVRA2 PALAVRA3 PALAVRA4 PALAVRA5
 ```
 
 Exemplo:
-```
+
+```text
 001 FINANCEIRO INVESTIMENTO RENDA GASTOS DESPESAS LUCRO
 002 CONTABILIDADE BALANÇO BALANCETE RAZÃO ENTRADA SAÍDA
 ```
 
 Regras:
-- O código é um número inteiro de 3 dígitos
-- Exatamente 5 palavras-chave por departamento
-- Sem palavras compostas e sem palavras-chave repetidas
+
+* Código com 3 dígitos;
+* Um departamento por linha;
+* Exatamente 5 palavras-chave;
+* Sem palavras repetidas ou compostas.
 
 ---
 
-## ⚙️ Como compilar e executar
+## ⚙️ Compilação
 
-### Pré-requisitos
-- Compilador C++ com suporte a C++11 ou superior (g++, clang++)
-- Terminal com suporte a cores ANSI (Terminal do macOS, Linux, Windows Terminal)
-
-### Compilar
 ```bash
 g++ -O2 -o Trab Trab.cpp
 ```
 
-### Executar
+## ▶️ Execução
+
 ```bash
 ./Trab
 ```
@@ -56,31 +66,24 @@ g++ -O2 -o Trab Trab.cpp
 
 ---
 
-## 🔍 Funcionalidades
+## 📚 Métodos de Ordenação
 
-### 1. Pesquisa por palavra-chave
-Informe uma palavra-chave e o sistema exibe o departamento correspondente, com a palavra destacada em verde.
+O projeto utiliza três algoritmos clássicos de ordenação:
 
-### 2. Pesquisa por departamento
-Informe o nome de um departamento e o sistema exibe o código identificador e todas as suas palavras-chave.
+* **Shell Sort**
+* **Heap Sort**
+* **Merge Sort**
 
-### 3. Listar todos
-Exibe todos os departamentos importados com seus códigos e palavras-chave.
+Uma descrição resumida do funcionamento de cada algoritmo está disponível em **`METODOS_ORDENACAO.md`**.
 
 ---
 
-## 🖥️ Interface
+## 🎨 Interface
 
-A interface roda no terminal com cores via códigos ANSI:
-
-- 🔵 Azul — títulos e rótulos
-- 🟡 Amarelo — códigos e entrada do usuário
-- 🟢 Verde — palavra-chave encontrada em destaque
-- ⚪ Cinza — informações secundárias
-- 🔴 Vermelho — erros e resultados não encontrados
+O sistema utiliza cores ANSI para destacar menus, resultados, entradas do usuário e mensagens de erro, tornando a navegação mais intuitiva.
 
 ---
 
 ## 🧑🏾‍💻 Autor
 
-André Luiz Faria Vitor
+**André Luiz Faria Vitor**
